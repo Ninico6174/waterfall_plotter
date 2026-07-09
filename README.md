@@ -1,6 +1,6 @@
 # Schottky Data Waterfall Visualizer (肖特基数据瀑布图交互式可视化工具)
 
-这是一个基于 Python 开发的交互式数据可视化工具，专门用于读取、解析 Schottky（肖特基）频谱，可以读取 `.npz` 数据文件，并动态绘制高分辨率的**时频瀑布图（Waterfall Plot / Spectrogram）**。
+这是一个基于 Python 开发的交互式数据可视化工具，专门用于读取、解析 Schottky（肖特基）频谱，可以读取 `.npz` 数据、'.data'文件，并动态绘制高分辨率的**时频瀑布图（Waterfall Plot / Spectrogram）**。
 
 ## waterfallPLOt_npz 核心功能
 读取频谱npz文件
